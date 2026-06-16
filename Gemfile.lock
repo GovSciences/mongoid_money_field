@@ -1,10 +1,10 @@
 PATH
   remote: .
   specs:
-    mongoid_money_field (7.3.1)
+    mongoid_money_field (7.4.0)
       monetize
       money (~> 6.19)
-      mongoid (~> 7.0)
+      mongoid
 
 GEM
   remote: https://rubygems.org/
